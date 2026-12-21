@@ -28,8 +28,8 @@ Print the flower type assigned to each garden in order.
 ```
 
 Program to implement Reverse a String
-Developed by: LOGESH B
-Register Number:212224110034
+Developed by: Gokul S
+Register Number:212223040051
 import java.util.*;
 
 public class GardenFlowerPlanner {
